@@ -7,7 +7,8 @@ I also love designing UI/UX of my own apps, so everything is built by myself.
 
 ## Skills
 ### App Development
-- ☕ Java, Android Studio
+- ☕ Languages: Java, Kotlin, Dart, Flutter
+- 🖥️ Tools: Android Studio
 ### Security
 - 🔓 SIEM/IDR: Wazuh, Splunk, Elastic Stack
 - 🛜 Network Analysis: nmap, Wireshark
